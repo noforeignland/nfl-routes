@@ -34,16 +34,15 @@ Line colours and opacity, label zooms and road fading are constants at the top o
 3. Bump the nfl-routes version in nfl-compose and pull it on the server
 
 The image's own nginx (`nginx.conf`) serves the page at `/routes` (no trailing slash) and the page's files under
-the `/routes/` prefix - e.g. `/routes/routes.js`, `/routes/panel.css`, `/routes/data/meta.json`,
-`/routes/data/tiles/{z}/{x}/{y}.pbf`. The edge nginx proxies both to it: the first block is the page, the second its files.
+`/routes/` - e.g. `/routes/routes.js`, `/routes/data/tiles/{z}/{x}/{y}.pbf`. In nfl-nginx, one prefix location passes
+both through unchanged:
 
 ```nginx
-location = /routes {
-    set $routes http://nfl-routes:80;
-    proxy_pass $routes;
-}
-location ^~ /routes/ {
-    set $routes http://nfl-routes:80;
-    proxy_pass $routes;
+upstream nfl-routes  { server nfl-routes:80; }
+
+location /routes {
+    proxy_pass http://nfl-routes/routes;
 }
 ```
+
+nfl-nginx must list `nfl-routes` in `depends_on` (nginx won't start if an upstream's container isn't running).

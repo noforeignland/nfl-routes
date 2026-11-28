@@ -38,6 +38,13 @@ function nflFadeRoads(map) {
         .forEach(layer => map.setPaintProperty(layer.id, 'line-opacity', NFL_ROAD_OPACITY));
 }
 
+// turns the labels kept by nflLimitLabels on or off
+function nflShowLabels(map, show) {
+    Object.keys(NFL_LABEL_MIN_ZOOM)
+        .filter(id => map.getLayer(id))
+        .forEach(id => map.setLayoutProperty(id, 'visibility', show ? 'visible' : 'none'));
+}
+
 function nflDimSatellite(map) {
     if (map.getLayer('satellite')) {
         map.setPaintProperty('satellite', 'raster-brightness-max', 0.55);
@@ -160,10 +167,12 @@ async function nflStart() {
     const style = structuredClone(NFL_LINE_STYLE);
 
     const slider = document.getElementById('month');
+    const labelsCheckbox = document.getElementById('labels');
 
     map.on('style.load', () => {
         nflDimSatellite(map);
         nflLimitLabels(map);
+        nflShowLabels(map, labelsCheckbox.checked);
         nflFadeRoads(map);
         if (meta) {
             nflAddTracks(map, meta, style);
@@ -172,4 +181,5 @@ async function nflStart() {
     });
 
     slider.addEventListener('input', () => nflSetMonth(map, style, Number(slider.value)));
+    labelsCheckbox.addEventListener('change', () => nflShowLabels(map, labelsCheckbox.checked));
 }

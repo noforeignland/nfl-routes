@@ -11,6 +11,16 @@ h1 { margin: 10px 0 4px; font-size: 20px; font-weight: 600; }
 .stats { margin: 0 0 12px; color: #FFB37A; font-size: 12px; }
 #month { width: 100%; margin: 0; accent-color: #dd3f25; }
 .month-label { margin-top: 4px; font-size: 16px; font-weight: 600; color: #fff; }
+/* Material-style checkbox, matching the slider */
+.labels-toggle { display: flex; align-items: center; gap: 10px; margin-top: 14px; color: #d0d4dc; cursor: pointer; user-select: none; }
+.labels-toggle input { appearance: none; -webkit-appearance: none; position: relative; flex-shrink: 0; margin: 0 0 0 1px;
+                       width: 16px; height: 16px; border: 2px solid #9aa1ad; border-radius: 2px; background: transparent;
+                       cursor: pointer; transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s; }
+.labels-toggle input:checked { background: #dd3f25; border-color: #dd3f25; }
+.labels-toggle input:checked::after { content: ""; position: absolute; left: 3.5px; top: 0; width: 4px; height: 9px;
+                                       border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.labels-toggle:hover input { box-shadow: 0 0 0 8px rgba(221, 63, 37, 0.15); }
+.labels-toggle input:focus-visible { box-shadow: 0 0 0 8px rgba(221, 63, 37, 0.3); outline: none; }
 .pitch { margin: 14px 0 0; color: #d0d4dc; }
 .join { display: block; margin-top: 10px; padding: 9px 12px; border-radius: 8px; text-align: center;
         color: #fff; background: #dd3f25; text-decoration: none; font-weight: 600; font-size: 14px; }
