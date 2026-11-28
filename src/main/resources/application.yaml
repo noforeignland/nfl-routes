@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: nfl-routes
+  main:
+    banner-mode: off
+    web-application-type: none
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # net_write_timeout raised so the streamed result set isn't dropped by MySQL
+    url: jdbc:mysql://localhost:3306/noforeignland?sessionVariables=net_write_timeout=600
+    username: nfl
+    password: nflpw
+    hikari:
+      pool-name: Hikari-NFL
+      maximum-pool-size: 2
+
+nfl:
+  routes:
+    # tiles, GeoJSON and meta.json are written here (served with the viewer)
+    output-dir: viewer/routes/data
+    # Homebrew install location (IntelliJ may not have /opt/homebrew/bin on its PATH)
+    tippecanoe-path: /opt/homebrew/bin/tippecanoe
+    tippecanoe-max-threads: 4
+    # tiles are built for these zooms; the map enlarges max-zoom tiles when zoomed in further
+    min-zoom: 0
+    max-zoom: 10
+    # segment filters
+    min-speed-kn: 1
+    max-speed-kn: 20
+    max-gap-hours: 6
+    max-gap-nm: 50
+    # land filter: OpenStreetMap simplified land polygons (EPSG:3857 shapefile), blank to disable.
+    # Download https://osmdata.openstreetmap.de/download/simplified-land-polygons-complete-3857.zip and unzip into data/
+    land-polygons-path: data/simplified-land-polygons-complete-3857/simplified_land_polygons.shp
+    # a segment is dropped if it runs over land for more than about twice this distance
+    land-tolerance-metres: 250
+
+logging:
+  level:
+    com.noforeignland: info

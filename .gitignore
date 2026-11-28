@@ -1,0 +1,15 @@
+# build output
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# OpenStreetMap land polygons (downloaded, large)
+data/
+
+# generated tiles, GeoJSON and meta.json (rebuilt by NflRoutesMain, large)
+viewer/routes/data/

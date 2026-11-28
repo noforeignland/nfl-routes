@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.0377385,0,0,0.0377385,8.74019,5.24881)">
+        <g transform="matrix(1.97924,0,0,1.97924,-322.556,-508.908)">
+            <ellipse cx="313.716" cy="455.178" rx="267.76" ry="268.326" style="fill:rgb(221,63,37);"/>
+        </g>
+        <g transform="matrix(0.852413,0,0,0.893782,25.8144,40.1121)">
+            <path d="M523.594,519.609L346.912,519.609L346.912,212.205C198.485,243.642 138.596,333.574 114.719,408.984L114.719,0.904C567.567,97.005 523.594,519.609 523.594,519.609Z" style="fill:white;fill-rule:nonzero;"/>
+        </g>
+        <g transform="matrix(0.852413,0,0,0.893782,25.8144,40.1121)">
+            <path d="M639.477,565.536C589.536,693.272 465.381,784 319.738,784C174.294,784 50.138,693.272 0,565.536L639.477,565.536Z" style="fill:white;fill-rule:nonzero;"/>
+        </g>
+    </g>
+</svg>

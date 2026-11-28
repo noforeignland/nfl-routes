@@ -1,0 +1,19 @@
+html, body { margin: 0; height: 100%; background: #05080f; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+#map { position: absolute; inset: 0; }
+.panel { position: absolute; z-index: 2; top: 12px; left: 12px; width: 300px; max-width: calc(100% - 24px); box-sizing: border-box;
+         padding: 14px 16px; border-radius: 12px; color: #f2f2f2; font-size: 13px; line-height: 1.45;
+         background: rgba(8, 12, 22, 0.72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.brand { display: flex; align-items: center; gap: 10px; width: 100%; color: #fff; text-decoration: none; }
+.brand img { width: 42px; height: 42px; flex-shrink: 0; }
+.brand span { font-family: "Comfortaa", system-ui, sans-serif; font-weight: 700; font-size: 27px; letter-spacing: -0.01em; white-space: nowrap; }
+h1 { margin: 10px 0 4px; font-size: 20px; font-weight: 600; }
+.intro { margin: 0 0 12px; color: #d0d4dc; }
+.stats { margin: 0 0 12px; color: #FFB37A; font-size: 12px; }
+#month { width: 100%; margin: 0; accent-color: #dd3f25; }
+.month-label { margin-top: 4px; font-size: 16px; font-weight: 600; color: #fff; }
+.pitch { margin: 14px 0 0; color: #d0d4dc; }
+.join { display: block; margin-top: 10px; padding: 9px 12px; border-radius: 8px; text-align: center;
+        color: #fff; background: #dd3f25; text-decoration: none; font-weight: 600; font-size: 14px; }
+.join:hover { background: #c9351d; }
+.note { margin-top: 8px; text-align: center; font-size: 11px; color: #9aa1ad; }
+

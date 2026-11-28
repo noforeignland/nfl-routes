@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="utf-8">
+    <title>Sailing routes around the world | Noforeignland</title>
+    <meta name="description" content="Where cruising sailors actually sail, month by month - built from millions of positions logged by Noforeignland boats.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/routes/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&display=swap" rel="stylesheet">
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.css" rel="stylesheet">
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.js"></script>
+    <script src="/routes/config.js"></script>
+    <script src="/routes/routes.js"></script>
+    <link href="/routes/panel.css" rel="stylesheet">
+</head>
+<body>
+<div id="map"></div>
+<div class="panel">
+    <a class="brand" href="/"><img src="/routes/nfl-logo.svg" alt=""><span>noforeignland</span></a>
+    <h1>Sailing routes</h1>
+    <p class="intro">Explore millions of nautical miles sailed by the noforeignland community. The brighter the route, the more boats have sailed it.</p>
+    <input id="month" type="range" min="0" max="12" step="1" value="0" aria-label="Month">
+    <div class="month-label" id="monthLabel">All months</div>
+    <p class="pitch">Track your adventures for free, follow friends, connect your favourite yacht tracker and keep your sailing history forever.</p>
+    <a class="join" href="/">Join Noforeignland</a>
+    <div class="note">Not for navigation.</div>
+</div>
+<script>nflStart();</script>
+</body>
+</html>

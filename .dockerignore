@@ -1,0 +1,5 @@
+# only the nginx config and the page (with its tiles) go into the image
+*
+!nginx.conf
+!viewer/routes
+viewer/routes/data/tracks.geojsonl
